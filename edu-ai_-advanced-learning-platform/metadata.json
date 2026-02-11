@@ -1,0 +1,7 @@
+{
+  "name": "Edu-AI: Advanced Learning Platform",
+  "description": "A comprehensive educational tool that summarizes content, creates flashcards, and generates practice quizzes from text, PDFs, or URLs using the Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
